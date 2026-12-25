@@ -14,12 +14,12 @@ import (
 const golf = `"id":943320027,"brand":"Volkswagen","model":"Golf","year":2024,"variant":"Hatchback","trim":"Life"`
 
 var answers = map[string]string{
-	"/api/brands":                             `{"brands":["Land Rover","Volkswagen"]}`,
-	"/api/Land Rover":                         `[{"brand":"Land Rover","models":["Defender"]}]`,
-	"/api/Volkswagen/Golf":                    `[{"years":[2019,2024]}]`,
-	"/api/Volkswagen/Golf/2024":               `[{"variants":["Hatchback"]}]`,
-	"/api/Volkswagen/Golf/2024/Hatchback":     `[{"trims":["Life","Base"]}]`,
-	"/api/Volkswagen/Golf/2024/Hatchback/Life": `[{` + golf + `,"views":{"front":true,"rear":false}}]`,
+	"/api/brands":                                     `{"brands":["Land Rover","Volkswagen"]}`,
+	"/api/Land Rover":                                 `[{"brand":"Land Rover","models":["Defender"]}]`,
+	"/api/Volkswagen/Golf":                            `[{"years":[2019,2024]}]`,
+	"/api/Volkswagen/Golf/2024":                       `[{"variants":["Hatchback"]}]`,
+	"/api/Volkswagen/Golf/2024/Hatchback":             `[{"trims":["Life","Base"]}]`,
+	"/api/Volkswagen/Golf/2024/Hatchback/Life":        `[{` + golf + `,"views":{"front":true,"rear":false}}]`,
 	"/api/Volkswagen/Golf/2024/Hatchback/Life/colors": `[{"colors":["default","Arctic White"]}]`,
 	"/api/Volkswagen/Golf/2024/Hatchback/Life/front_left": `[{` + golf + `,"view":"front_left","format":"webp",
 		"settings":{"color":"default","color_id":0,"shadow":true},"image_url":"https://cdn.example/golf.webp","errornotes":["F04"]}]`,
